@@ -6,7 +6,7 @@
 
 - 📫 How to reach me **mgthejas89@gmail.com*
 
-<h3 align="left">Connect with me:</h3>
+<h3 align="left">Connect with me: *https://www.linkedin.com/in/thejas-s-gowda-989542386</h3>
 <p align="left">
 </p>
 
